@@ -1,0 +1,12 @@
+torch
+torchvision
+numpy
+scipy
+matplotlib
+gymnasium
+gym-pusht
+pygame
+pymunk
+shapely
+imageio
+lerobot[dataset]
